@@ -1,0 +1,8 @@
+# Secrets and API Keys
+config.js
+*.env
+secrets.env
+.env
+
+# Mac/OS Junk
+.DS_Store

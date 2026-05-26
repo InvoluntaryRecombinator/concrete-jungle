@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concrete Jungle: The Zoo Around You</title>
+    <link
+      href="https://api.mapbox.com/mapbox-gl-js/v3.12.0/mapbox-gl.css"
+      rel="stylesheet"
+    />
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.12.0/mapbox-gl.js"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="control-panel">
+        <div class="panel-inner">
+          <img
+            src="logo-black-2.png"
+            alt="Concrete Jungle logo"
+            style="mix-blend-mode: screen; max-width: 100%; margin-bottom: 20px;"
+          />
+
+          <p class="panel-kicker">NYC 311 Wildlife Index</p>
+          <h1>Concrete Jungle: <span>The Zoo Around You</span></h1>
+          <p class="panel-copy">
+            Track the unofficial animal geography of New York City, one complaint
+            layer at a time.
+          </p>
+
+          <div class="layer-controls" role="group" aria-label="Animal map layers">
+            <button
+              class="layer-toggle"
+              type="button"
+              data-layer="blackMarket"
+              aria-pressed="false"
+              
+            >
+              <span class="layer-name">The Black Market</span>
+              <span class="layer-detail">Illegal pets and exotic sales reports</span>
+            </button>
+
+            <button
+              class="layer-toggle"
+              type="button"
+              data-layer="swarms"
+              aria-pressed="false"
+              
+            >
+              <span class="layer-name">The Swarms</span>
+              <span class="layer-detail">Bee and wasp harboring complaints</span>
+            </button>
+
+            <button
+              class="layer-toggle"
+              type="button"
+              data-layer="safari"
+              aria-pressed="false"
+              
+            >
+              <span class="layer-name">Urban Safari</span>
+              <span class="layer-detail">Wildlife encounters inside city parks</span>
+            </button>
+
+            <button
+              class="layer-toggle"
+              type="button"
+              data-layer="roadkill"
+              aria-pressed="false"
+              
+            >
+              <span class="layer-name">Roadkill Radar</span>
+              <span class="layer-detail">Dead animal incidents across the boroughs</span>
+            </button>
+          </div>
+
+          <div class="panel-footer">
+            <p class="panel-status" id="panel-status" aria-live="polite">
+              Initializing the street grid...
+            </p>
+            <p class="panel-summary" id="layer-summary" aria-live="polite">
+              Active Layers: 0 | Total Animals Mapped: 0
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="map-shell">
+        <div id="map" aria-label="Map of NYC animal-related complaints"></div>
+      </main>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
